@@ -8,7 +8,7 @@ license on these terms. It does not cover separately licensed
 third-party components, assets, data or distributions. See LICENSE-SCOPE.md for the exact source scope.
 
 2. Base Terms. The GNU General Public License version 3 is included
-as the Base Terms (https://www.gnu.org/licenses/gpl-3.0.html). Its
+as the Base Terms (see LICENSE). Its
 rules apply except as expressly modified below. This is a separate
 license, not an additional term of an unmodified GPLv3 grant.
 

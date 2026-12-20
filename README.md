@@ -78,6 +78,7 @@ Url=http://127.0.0.1:6000/translate
 修改好后，就可以正常使用了。  
 
 
-## No Claude 许可
+## 许可证
 
-本分支部分原创源码采用独立许可，见 [适用范围](LICENSE-SCOPE.md) 和 [许可原文](LICENSE-NO-CLAUDE.txt)。其他文件和此前版本的许可不变。
+- [GPLv3 全文](LICENSE)：适用于未纳入 No Claude 的内容。
+- [No Claude Copyleft 1.0](LICENSE-NO-CLAUDE.txt)：适用于[范围说明](LICENSE-SCOPE.md)列明的原创代码。对这一部分，GPLv3 是新许可引用的基础条款，不是另一项可选授权。
