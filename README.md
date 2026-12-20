@@ -76,3 +76,8 @@ FallbackEndpoint=
 Url=http://127.0.0.1:6000/translate  
 
 修改好后，就可以正常使用了。  
+
+
+## No Claude 许可
+
+本分支部分原创源码采用独立许可，见 [适用范围](LICENSE-SCOPE.md) 和 [许可原文](LICENSE-NO-CLAUDE.txt)。其他文件和此前版本的许可不变。
