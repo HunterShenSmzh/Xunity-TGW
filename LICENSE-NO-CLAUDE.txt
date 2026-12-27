@@ -1,33 +1,129 @@
-No Claude Copyleft License 1.0
-SPDX-License-Identifier: LicenseRef-No-Claude-Copyleft-1.0
+No Claude Copyleft License 1.1
+SPDX-License-Identifier: LicenseRef-No-Claude-Copyleft-1.1
 Copyright (c) 2024 HunterShenSmzh
 
-1. Scope. This license covers only the files specifically identified
-in the release notice that the named licensors have authority to
-license on these terms. It does not cover separately licensed
-third-party components, assets, data or distributions. See LICENSE-SCOPE.md for the exact source scope.
+1. Scope
 
-2. Base Terms. The GNU General Public License version 3 is included
-as the Base Terms (see LICENSE). Its
-rules apply except as expressly modified below. This is a separate
-license, not an additional term of an unmodified GPLv3 grant.
+This License applies to the material expressly placed under
+it by its copyright holders (the "Work"), including covered
+modifications. Independent works distributed alongside the
+Work do not become covered solely by such distribution.
 
-3. Excluded Parties. This grant does not extend to Anthropic, PBC,
-its successors, entities under its control or common control, or
-persons or systems acting on their behalf in that capacity. No
-copyright or patent permission under this license is granted to
-them, including any such permission necessary for collection,
-copying, training, fine-tuning, distillation, or evaluation.
+2. Base Terms and Grant
 
-4. Downstream. Recipients conveying covered material or covered
-modifications must retain this license and applicable notices.
-Recipients must not knowingly transfer covered material to an
-excluded party for that party's use or purport to authorize that use.
-Public hosting alone does not breach this clause. Independent use of
-Claude tools does not by itself exclude a recipient or license
-Anthropic to retain or use the covered material.
+The GNU General Public License, version 3 (29 June 2007),
+distributed in its original, unmodified form with the Work,
+is incorporated by reference as the Base Terms.
 
-5. Priority and existing rights. Sections 3 and 4 control over any
-conflicting Base Terms solely as necessary to give effect to the
-exclusion. This license does not revoke earlier grants, change
-third-party licenses, or restrict rights granted by applicable law.
+The copyright holders grant recipients other than Excluded
+Parties the permissions described in those Base Terms,
+subject to this License in its entirety.
+
+For covered material, references in the Base Terms to the
+applicable license mean this License. In the event of a
+conflict, this License controls.
+
+This is an independent source-available copyleft license,
+not the GNU GPL itself. The accompanying GPLv3 text is
+not a separate or alternative license grant for the Work.
+
+3. No Claude Exclusion
+
+"Excluded Party" means Anthropic, PBC, its successors and
+assigns, entities controlling, controlled by, or under
+common control with it, and persons or organizations while
+acting on their behalf.
+
+Control means the ability to direct management or policy,
+whether through ownership, agreement, or other means.
+
+The exclusion also applies to automated systems, models,
+products, crawlers, data pipelines, and services operated
+by or for Excluded Parties, including Claude, Claude Code,
+ClaudeBot, and their successors.
+
+Except for the limited processing expressly permitted in
+Section 5, no copyright, patent, database, or other
+licensable rights in the Work are granted to Excluded
+Parties, directly or through intermediaries.
+
+4. Reservation of Rights
+
+The copyright holders expressly reserve all text and data
+mining rights against Excluded Parties to the extent
+recognized by applicable law, including under Article
+4(3) of Directive (EU) 2019/790.
+
+No permission is granted to Excluded Parties for crawling,
+scraping, ingestion, dataset preparation, pretraining,
+post-training, fine-tuning, evaluation, benchmarking,
+distillation, synthetic data generation, or any other use
+of the Work requiring the holders' permission.
+
+These reservations extend to protected portions of the
+Work incorporated into other material, but do not claim
+rights over independently created works or unprotected
+ideas, facts, or methods.
+
+5. Independent Users and Intermediaries
+
+Independent recipients may choose their own development
+tools, including AI services, for their own purposes.
+
+An Excluded Party may process the Work solely as necessary
+to provide a requested inference session to an eligible
+independent recipient, including transient caching and
+logging strictly required by applicable law. This limited
+permission does not authorize retention beyond that
+purpose, training, evaluation, distillation, or reuse
+for the service provider's own purposes.
+
+Recipients must not knowingly supply or authorize use of
+the Work by an Excluded Party outside this limited
+permission. Ordinary public hosting or distribution
+without such knowledge is not itself a violation.
+
+6. Copyleft and Downstream Licensing
+
+Conveyed copies and covered modifications must retain this
+License, the unmodified Base Terms, applicable notices,
+and the corresponding source obligations of the Base Terms.
+
+Each eligible downstream recipient receives permissions
+directly from the copyright holders under this License.
+
+For clarity, Sections 7, 10, 13 and 14 of the Base Terms
+do not authorize removal of this License's exclusions,
+a grant to an Excluded Party, relicensing under an
+unmodified GNU license, or automatic adoption of a later
+license version for the Work.
+
+Separate permissions may be granted only by the relevant
+copyright holders.
+
+7. Termination and Cure
+
+A breach of this License terminates the breaching party's
+permissions. An eligible recipient who unintentionally
+breaches Sections 3–6 may regain those permissions by
+fully remedying the breach within 30 days of notice.
+
+An Excluded Party receives no automatic restoration of
+rights. Any separate authorization must be expressly
+granted in writing by the relevant copyright holders.
+
+Compliant downstream recipients retain their permissions.
+
+8. Interpretation
+
+If any provision is unenforceable, the remaining provisions
+continue to apply to the fullest extent permitted by law.
+
+This License does not revoke previously valid grants,
+alter separate third-party licenses, or restrict rights
+that applicable law makes non-waivable.
+
+The warranty disclaimers and liability limitations in
+Sections 15–17 of the Base Terms continue to apply.
+
+END OF TERMS

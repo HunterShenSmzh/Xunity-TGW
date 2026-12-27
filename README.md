@@ -81,4 +81,4 @@ Url=http://127.0.0.1:6000/translate
 ## 许可证
 
 - [GPLv3 全文](LICENSE)：适用于未纳入 No Claude 的内容。
-- [No Claude Copyleft 1.0](LICENSE-NO-CLAUDE.txt)：适用于[范围说明](LICENSE-SCOPE.md)列明的原创代码。对这一部分，GPLv3 是新许可引用的基础条款，不是另一项可选授权。
+- [No Claude Copyleft 1.1](LICENSE-NO-CLAUDE.txt)：适用于[范围说明](LICENSE-SCOPE.md)列明的原创代码。对这一部分，GPLv3 是新许可引用的基础条款，不是另一项可选授权。
